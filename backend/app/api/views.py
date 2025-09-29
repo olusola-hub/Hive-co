@@ -1,0 +1,7 @@
+from rest_framework.viewsets import ModelViewSet
+from ..models import Event
+from .serializers import TicketSerializers
+
+class PostViewSet(ModelViewSet):
+    queryset = Event.objects.all()
+    serializer_class = TicketSerializers
