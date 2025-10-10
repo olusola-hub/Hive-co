@@ -303,7 +303,7 @@ const Commune = () => {
             <div className="text-center py-12">
               <Calendar className="w-16 h-16 text-gray-300 mx-auto mb-4" />
               <h3 className="text-xl font-semibold text-gray-600">No events found</h3>
-              <p className="text-gray-500">Try selecting a different category</p>
+              <p className="text-gray-500">Try selecting a different category.</p>
             </div>
           )}
         </div>
